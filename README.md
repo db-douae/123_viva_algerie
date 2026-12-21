@@ -5,3 +5,6 @@
 
 - أنيميشن مبني من **بكسلات موجهة (Vector Pixels)* لتزيين طرفية المستخدم (برمجة إبداعية) باللغة البايثون
 > **NOTE:** This code was written with the assistance of AI.
+
+```bash
+python viva2.py
